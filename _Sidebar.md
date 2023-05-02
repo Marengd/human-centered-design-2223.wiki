@@ -16,14 +16,14 @@
 [Vooruitblik]() <br>
 
 ## Week 2
-&nbsp;&nbsp;[...]() <br>
-&nbsp;&nbsp;[...]() <br>
-&nbsp;&nbsp;[...]() <br>
+[...]() <br>
+[...]() <br>
+[...]() <br>
 
 ## Week 3
-&nbsp;&nbsp;[Reces]() <br>
+[Reces]() <br>
 
 ## Week 4
-&nbsp;&nbsp;[...]() <br>
-&nbsp;&nbsp;[...]() <br>
-&nbsp;&nbsp;[...]() <br>
+[...]() <br>
+[...]() <br>
+[...]() <br>
