@@ -3,9 +3,9 @@
 ## Week 1
 [Inleiding](https://github.com/Marengd/human-centered-design-2223/wiki/Week-1-Inleiding) <br>
 
-[Opdracht]() <br>
+[Opdracht](https://github.com/Marengd/human-centered-design-2223/wiki/Week-1-Opdracht) <br>
 
-[Probleemstelling]() <br>
+[Probleemstelling](https://github.com/Marengd/human-centered-design-2223/wiki/Week-1-Probleemstelling) <br>
 [Oplossingsrichting]() <br>
 
 [Voorbereiding]() <br>
