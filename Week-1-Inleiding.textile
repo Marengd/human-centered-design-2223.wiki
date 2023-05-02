@@ -1,0 +1,16 @@
+<h6>Danian Marengo</h6>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+
+<h2> Inleiding </h2>
+
+<p>A User Story is a short, simple description of a requirement or wish of the user of a product or system. A User Story can help to capture the user's desires in a structured and understandable way.</p>
+
+<br>
