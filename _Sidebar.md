@@ -1,7 +1,7 @@
 
 
 ## Week 1
-[Inleiding]() <br>
+[Inleiding](https://github.com/Marengd/human-centered-design-2223/wiki/Inleiding) <br>
 
 [Opdracht]() <br>
 
