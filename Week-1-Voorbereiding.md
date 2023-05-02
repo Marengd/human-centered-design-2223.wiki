@@ -16,3 +16,19 @@
 
    # Voorbereiding
    De voorbereidingen die we hebben getroffen voor het uitvoeren van tests met onze testpersoon Marie.
+
+
+
+<br>
+<br>
+<br>
+<br>
+
+   ## Hoe ik dit te weten ga komen
+
+  <p> In tegenstelling tot de andere testpersonen komt Marie op de dag dat we de opdracht kregen al voor een kennismakingsgesprek. Hierdoor hebben we minder tijd om ons voor te bereiden, maar we willen deze kans niet verloren laten gaan. Daarom is het belangrijk dat we zo veel mogelijk inzichten en bevindingen verzamelen.
+
+Voorafgaand aan het gesprek zijn we als groep van acht bij elkaar gekomen om een lijst met vragen op te stellen. Hiermee willen we een zo goed mogelijk beeld krijgen van Marie als persoon, de uitdagingen waar zij mee te maken heeft en hoe zij de eventuele oplossing ziet. <p>
+
+   <br>
+   <br>
