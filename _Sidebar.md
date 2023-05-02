@@ -9,21 +9,31 @@
 [Oplossingsrichting]() <br>
 
 [Voorbereiding]() <br>
+
 [Onderzoeksvragen]() <br>
 [Onderzoeksresultaten]() <br>
+
 [Evaluatie]() <br>
 [Conclusie]() <br>
 [Vooruitblik]() <br>
 
 ## Week 2
-[...]() <br>
-[...]() <br>
-[...]() <br>
+[Voorbereiding]() <br>
+
+[Design Principes]() <br>
+
+[Onderzoeksvragen]() <br>
+[Onderzoeksresultaten]() <br>
+
+[Evaluatie]() <br>
+[Conclusie]() <br>
+[Vooruitblik]() <br>
 
 ## Week 3
 [Reces]() <br>
 
 ## Week 4
-[...]() <br>
-[...]() <br>
-[...]() <br>
+[Design Principes]() <br>
+[User Needs]() <br>
+
+[Eindproduct]() <br>
