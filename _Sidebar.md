@@ -2,12 +2,11 @@
 
 ## Week 1
 &nbsp;&nbsp;[Inleiding]() <br>
-<br>
+
 &nbsp;&nbsp;[Opdracht]() <br>
 
 &nbsp;&nbsp;[Probleemstelling]() <br>
 &nbsp;&nbsp;[Oplossingsrichting]() <br>
-<br>
 
 &nbsp;&nbsp;[Voorbereiding]() <br>
 &nbsp;&nbsp;[Onderzoeksvragen]() <br>
