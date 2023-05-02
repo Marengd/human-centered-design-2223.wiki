@@ -1,4 +1,3 @@
-<h6>Inleiding</h6>
 <p>A User Story is a short, simple description of a requirement or wish of the user of a product or system. A User Story can help to capture the user's desires in a structured and understandable way.</p>
 
 <br>
