@@ -46,7 +46,7 @@ Marie, mijn testpersoon, is doof. Een transcriptie verliest veel nuance voor haa
 <br>
 <br>
 
-###### Probleem met betrekking tot het bekijken van documentaires en films.
+### Probleem met betrekking tot het bekijken van documentaires en films.
 Marie verliest veel nuance tijdens het kijken naar een film of documentaire. Hoewel veel films gesloten ondertiteling aanbieden, zijn deze vaak zo neutraal mogelijk.
 
 <br>
