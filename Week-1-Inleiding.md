@@ -1,5 +1,3 @@
-<h6> Introductie op het onderwerp van het document, de belangrijkste doelen en doelstellingen van het document, en een overzicht van de structuur en inhoud van het document. <h6>
-
 <br>
 
 ### Ontwerpen voor één specifieke persoon.
