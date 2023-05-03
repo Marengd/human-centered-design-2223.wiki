@@ -2,7 +2,6 @@
 Brief Description.
 
 <br>
-<br>
 
 ###### AB, Language
 ### A Custom Design for One Specific Person.
@@ -36,7 +35,6 @@ Marie is deaf and identifies as such, which means that her first language is Dut
 #### De opdracht.
 Korte beschrijving.
 
-<br>
 <br>
 
 ###### AB , Taal.
