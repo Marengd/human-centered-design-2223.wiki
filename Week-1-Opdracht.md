@@ -1,4 +1,4 @@
-### The Assignment.
+### Title.
 Brief Description.
 
 <br>
@@ -32,7 +32,7 @@ Marie is deaf and identifies as such, which means that her first language is Dut
 <br>
 <br>
 
-### De opdracht.
+### Titel.
 Korte beschrijving.
 
 <br>
