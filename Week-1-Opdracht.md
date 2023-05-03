@@ -7,8 +7,6 @@ Brief Description.
 ### A Custom Design for One Specific Person.
 In this course, we are tasked with creating a design for a specific person. We test and improve our design each week through iteration, with the aim of eventually creating a unique and custom design for this person.
 
-<br>
-
 It is important to consider who this person is, what they like, and how they use a computer.
 
 <br>
