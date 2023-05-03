@@ -1,27 +1,35 @@
-<p>Probleem</p>
+### Title.
+Brief Description.
+
+<br>
+
+###### AB, Language
+### A Custom Design for One Specific Person.
+In this course, we are tasked with creating a design for a specific person. We test and improve our design each week through iteration, with the aim of eventually creating a unique and custom design for this person.
+
+<br>
+
+//
 
 <br>
 <br>
 <br>
 <br>
 
-
-
-
-### Het probleem
-Marie van Driessche loopt tegen een specifiek probleem aan. Het is aan mij om een oplossing uit te werken en dit probleem op te lossen. De focus ligt hierbij op het identificeren en oplossen van het probleem waar Marie van Driessche mee te maken heeft.
+### Titel.
+Korte beschrijving.
 
 <br>
 
-###### Probleem met betrekking tot het luisteren van podcasts.
-Marie, mijn testpersoon, is doof. Een transcriptie verliest veel nuance voor haar. Het doel is om een oplossing te creëren die minstens net zo prettig is voor Marie als voor iemand die wel kan luisteren.
+###### AB , Taal.
+### Een op maat gemaakt ontwerp voor één specifieke persoon.
+In dit vak hebben we de taak om een ontwerp te maken voor een specifieke persoon. We testen en verbeteren ons ontwerp elke week door middel van iteratie, met als doel om uiteindelijk een uniek en op maat gemaakt ontwerp te creëren voor deze persoon.
 
 <br>
 
-###### Probleem met betrekking tot het bekijken van documentaires en films.
-Marie verliest enorm veel nuance tijdens het kijken naar een film of documentaire. Hoewel veel films closed captions aanbieden, zijn deze vaak zo neutraal mogelijk. 
+//
 
-Hoe kunnen we de closed captions verrijken zodat ze voor Marie meer betekenis krijgen ?
-
+<br>
+<br>
 <br>
 <br>
