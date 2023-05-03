@@ -1,5 +1,5 @@
-### Titel.
-Korte beschrijving.
+### Title.
+Short description.
 
 <br>
 
@@ -10,18 +10,19 @@ Marie van Driessche is experiencing a specific problem for which I need to devel
 <br>
 <br>
 
-### Probleem met betrekking tot het luisteren van podcasts.
-Marie, mijn testpersoon, is doof. Een transcriptie verliest veel nuance voor haar. Het doel is om een oplossing te creëren die voor Marie net zo prettig is als voor iemand die wel kan horen.
-
-<br>
-<br>
-
-###### Problem related to listening to podcasts.
+### Problem related to listening to podcasts.
 Marie, my test subject, is deaf. A transcription loses a lot of nuance for her. The goal is to create a solution that is as enjoyable for Marie as it is for someone who can hear.
 
 <br>
+<br>
 
-How can we enrich closed captioning so that it has more meaning for Marie?
+
+### Problem related to watching documentaries and movies.
+Marie loses a lot of nuance while watching a movie or documentary. Although many films offer closed captions, they are often as neutral as possible.
+
+<br>
+
+How can we enrich the closed captions so that they have more meaning for Marie?
 
 <br>
 <br>
