@@ -11,8 +11,6 @@ In this report, I document my findings each week, how I obtained them, and the c
 <br>
 <br>
 <br>
-<br>
-<br>
 
 ###### AB , Taal.
 ### Ontwerpen voor één specifieke persoon.
