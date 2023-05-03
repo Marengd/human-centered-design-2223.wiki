@@ -2,7 +2,6 @@
 Brief introduction.
 
 <br>
-<br>
 
 ###### AB , Taal.
 ### Designing for óne specific person.
@@ -21,7 +20,6 @@ In this report, I document my findings each week, how I obtained them, and the c
 #### De inleiding.
 Korte beschrijving.
 
-<br>
 <br>
 
 ###### AB , Taal.
