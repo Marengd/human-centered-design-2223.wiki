@@ -1,11 +1,11 @@
-#### The Assignment
+#### The Assignment.
 Brief Description.
 
 <br>
 <br>
 
 ###### AB, Language
-### A Custom Design for One Specific Person
+### A Custom Design for One Specific Person.
 In this course, we are tasked with creating a design for a specific person. We test and improve our design each week through iteration, with the aim of eventually creating a unique and custom design for this person.
 
 <br>
@@ -15,13 +15,13 @@ It is important to consider who this person is, what they like, and how they use
 <br>
 <br>
 
-### Allocation of Test Subjects
+### Allocation of Test Subjects.
 There are a total of four test subjects, and we as students of the Web Design And Development minor are divided among these four subjects.
 
 <br>
 <br>
 
-### My Assigned Test Subject
+### My Assigned Test Subject.
 The test subject assigned to me is Marie van Driessche.
 
 <br>
