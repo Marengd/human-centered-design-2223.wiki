@@ -1,3 +1,9 @@
+#### The introduction.
+Brief introduction.
+
+<br>
+<br>
+
 ###### AB , Taal.
 ### Designing for óne specific person.
 In the Human Centered Design course, we focus on designing products that are specifically tailored to real people. Our emphasis is on interaction, user- 
@@ -9,6 +15,12 @@ In this report, I document my findings each week, how I obtained them, and the c
 
 <br>
 <br>
+<br>
+<br>
+
+#### De inleiding.
+Korte beschrijving.
+
 <br>
 <br>
 
