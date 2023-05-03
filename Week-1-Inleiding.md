@@ -8,7 +8,6 @@ Brief introduction.
 In the Human Centered Design course, we focus on designing products that are specifically tailored to real people. Our emphasis is on interaction, user- 
  friendliness, and enjoyment. Our task is to create a design for one specific person each week and then improve it through iterative testing. The goal is to deepen our understanding of the user, verify our assumptions, and improve our designs by testing them with real people.
 
-<br>
 In this report, I document my findings each week, how I obtained them, and the conclusions I draw from them.
 
 
