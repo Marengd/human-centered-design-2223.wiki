@@ -16,7 +16,7 @@ It is important to consider who this person is, what they like, and how they use
 <br>
 
 ### Allocation of Test Subjects
-There are a total of four test subjects, and we as students of the <a href="https://everythingweb.org/">Web Design And Development minor</a> are divided among these four subjects.
+There are a total of four test subjects, and we as students of the Web Design And Development minor are divided among these four subjects.
 
 <br>
 <br>
@@ -51,7 +51,7 @@ Het is belangrijk om te overwegen wie deze persoon is, wat hij of zij leuk vindt
 <br>
 
 ### Toewijzing van testpersonen.
-Er zijn in totaal vier testpersonen en wij als cursisten van de <a href="https://everythingweb.org/">minor Web Design and Development</a> zijn verdeeld over deze vier personen.
+Er zijn in totaal vier testpersonen en wij als cursisten van de minor Web Design and Development zijn verdeeld over deze vier personen.
 
 <br>
 <br>
