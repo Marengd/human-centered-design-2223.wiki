@@ -23,7 +23,7 @@ Ondertitel.
 
 <br>
 
-#### Titel
+#### Thema 1
 Heeft Marie voorbeelden van films of shows waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten ? Zo ja, wat maakte het verschil in die gevallen ?
 
 Wat zijn de grootste frustraties of problemen van Marie met de huidige closed captions die ze gebruikt ?
