@@ -20,7 +20,7 @@ Korte beschrijving.
 ###### Meta.
 ### Onderzoeksvragen over Marie's ervaringen met gesloten ondertiteling.
 
-1.&nbsp; Heeft Marie voorbeelden van films of shows waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten ? Zo ja, wat maakte het verschil in die gevallen ?
+1.&nbsp; Heeft Marie voorbeelden van films of series waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten ? Zo ja, wat maakte het verschil in die gevallen ?
 
 2.&nbsp; Wat zijn de grootste frustraties of problemen van Marie met de huidige gesloten ondertiteling die ze gebruikt ?
 
