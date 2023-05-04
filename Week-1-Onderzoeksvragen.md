@@ -35,8 +35,6 @@ Wat zijn de grootste frustraties of problemen van Marie met de huidige closed ca
 ###### Vraag 3
 Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de closed captions niet voldoende informatie gaven over wat er in een scène gebeurde ?
 
-
-<br>
 <br>
 
 ### Onderscheid tussen sprekers en weergave van emoties.
@@ -48,7 +46,6 @@ Heeft Marie ooit moeite gehad om onderscheid te maken tussen verschillende sprek
 Hoe belangrijk vindt Marie de weergave van emoties en intonatie in closed captions? Zijn er momenten waarop ze dit aspect miste?
 
 <br>
-<br>
 
 ### Beschrijving van geluidseffecten en achtergrondgeluiden.
 
@@ -56,14 +53,12 @@ Hoe belangrijk vindt Marie de weergave van emoties en intonatie in closed captio
 Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschreven zou willen zien in de closed captions?
 
 <br>
-<br>
 
 ### Contextuele informatie en complexiteit.
 
 ###### Vraag 1
 Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in de closed captions, zoals culturele referenties of complexe verhaallijnen?
 
-<br>
 <br>
 
 ### Leesbaarheid en aanpassingsmogelijkheden.
