@@ -10,7 +10,7 @@ Korte beschrijving.
 <br>
 <br>
 
-### Kwaliteit en effectiviteit van gesloten ondertiteling.
+## Kwaliteit en effectiviteit van gesloten ondertiteling.
 
 ######  Heeft Marie voorbeelden van films of shows waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten? Zo ja, wat maakte het verschil in die gevallen?
 Marie gaf aan dat ze Netflix het beste vond qua gesloten ondertiteling, met series als "High on the Hog" en "Stranger Things" als goede voorbeelden. Ze vond de Nederlandse tv het slechtst, met wisselende kwaliteit en onduidelijkheden in de ondertiteling.
@@ -28,7 +28,7 @@ Marie noemde een voorbeeld uit een aflevering van "Langs de zijderoute", waarin 
 <br>
 <br>
 
-### Onderscheid tussen sprekers en weergave van emoties.
+## Onderscheid tussen sprekers en weergave van emoties.
 
 ###### Heeft Marie ooit moeite gehad om onderscheid te maken tussen verschillende sprekers in een gesprek vanwege de gesloten ondertiteling? Zo ja, kan ze een voorbeeld geven?
 Marie heeft soms moeite met het onderscheiden van sprekers in een gesprek, vooral als de namen niet duidelijk zijn uitgeschreven in de ondertiteling.
@@ -40,14 +40,14 @@ Marie vindt de weergave van emoties en intonatie in gesloten ondertiteling erg b
 <br>
 <br>
 
-### Beschrijving van geluidseffecten en achtergrondgeluiden.
+## Beschrijving van geluidseffecten en achtergrondgeluiden.
 
 ###### Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschreven zou willen zien in de gesloten ondertiteling?
 Marie zou graag meer beschrijvingen van geluidseffecten en achtergrondgeluiden in gesloten ondertiteling zien, zoals schietgeluiden of andere onverwachte geluiden die een schrikreactie kunnen veroorzaken.
 
 <br>
 
-### Contextuele informatie en complexiteit.
+## Contextuele informatie en complexiteit.
 
 ###### Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in de gesloten ondertiteling, zoals culturele referenties of complexe verhaallijnen?
 Marie gaf aan dat er momenten zijn waarop ze extra contextuele informatie in de gesloten ondertiteling zou waarderen. Bijvoorbeeld wanneer een film of serie verwijzingen naar andere werken of culturele aspecten bevat die zij misschien niet kent.
@@ -55,7 +55,7 @@ Marie gaf aan dat er momenten zijn waarop ze extra contextuele informatie in de 
 <br>
 <br>
 
-### Leesbaarheid en aanpassingsmogelijkheden.
+## Leesbaarheid en aanpassingsmogelijkheden.
 
 ###### Hoe ervaart Marie het lezen van gesloten ondertiteling in termen van lettertype, grootte en kleur? Zijn er aspecten die ze graag anders zou zien?
 Marie ervaart over het algemeen geen problemen met het lezen van gesloten ondertiteling, maar zou het wel prettig vinden als ze de mogelijkheid had om het lettertype, de grootte en de kleur van de ondertiteling aan te passen aan haar eigen voorkeuren.
