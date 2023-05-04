@@ -4,8 +4,59 @@ Short description.
 <br>
 
 ###### Meta.
-### ...
-...
+### Research Questions on Marie's Experiences with Closed Captioning.
+In this chapter, I present the research questions specifically aimed at exploring Marie's experiences with closed captioning. These questions are designed to help me gain a thorough understanding of Marie's perspective, the challenges she faces when using closed captions, and her ideas about potential solutions.
+
+<br>
+<br>
+
+### Quality and Effectiveness of Closed Captioning.
+
+###### Research Question
+Does Marie have examples of movies or shows where she thought the closed captioning worked particularly well or poorly? If so, what made the difference in those cases?
+
+###### Research Question
+What are Marie's biggest frustrations or issues with the current closed captioning she uses?
+
+###### Research Question
+Can Marie recall a specific moment when she felt that the closed captions did not provide enough information about what was happening in a scene?
+
+<br>
+
+### Distinguishing between speakers and displaying emotions.
+
+###### Research question
+Has Marie ever had difficulty distinguishing between different speakers in a conversation due to closed captioning? If so, can she provide an example?
+
+###### Research question
+How important does Marie find the representation of emotions and intonation in closed captioning? Were there moments when she felt this aspect was lacking?
+
+<br>
+
+### Description of Sound Effects and Background Noises.
+
+###### Research Question
+Are there specific sound effects or background noises that Marie would like to see described in the closed captions?
+
+<br>
+
+### Contextual Information and Complexity.
+
+###### Research Question
+Are there moments when Marie would like to have additional contextual information in the closed captions, such as cultural references or complex storylines?
+
+<br>
+
+### Readability and customization options.
+
+###### Research question
+How does Marie experience reading closed captions in terms of font, size, and color? Are there any aspects she would like to see differently?
+
+###### Research question
+Has Marie ever experienced issues with the timing or pace of closed captions? If so, how did this affect her viewing experience?
+
+###### Research question
+What customization options would Marie like to have when using closed captions, such as font size, colors, or display of emotions?
 
 <br>
 <br>
