@@ -1,21 +1,43 @@
-   ## Wat ik te weten wil komen
+### Title.
+Short description.
 
-   <p> 1. Heeft Marie voorbeelden van films of shows waarbij ze vond dat de closed captions bijzonder goed of slecht werkten ? Zo ja, wat maakte het verschil in die gevallen ? </p>
+<br>
 
-  <p> 2. Wat zijn de grootste frustraties of problemen van Marie met de huidige closed captions die ze gebruikt ? </p>
+###### Meta.
+### ...
+...
 
-   <p> 3. Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de closed captions niet voldoende informatie gaven over wat er in een scène gebeurde ? </p>
+<br>
+<br>
+<br>
+<br>
 
-   <p> 4. Heeft Marie ooit moeite gehad om onderscheid te maken tussen verschillende sprekers in een gesprek vanwege de closed captions? Zo ja, kan ze een voorbeeld geven ? </p>
+### Titel.
+Korte beschrijving.
 
-   <p> 5. Hoe belangrijk vindt Marie de weergave van emoties en intonatie in closed captions ? Zijn er momenten waarop ze dit aspect miste ? </p>
+<br>
 
-   <p> 6. Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschreven zou willen zien in de closed captions ? </p>
+###### Meta.
+### Onderzoeksvragen over Marie's ervaringen met gesloten ondertiteling.
 
-   <p> 7. Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in de closed captions, zoals culturele referenties of complexe verhaallijnen ? </p>
+1.&nbsp; Heeft Marie voorbeelden van films of shows waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten ? Zo ja, wat maakte het verschil in die gevallen ?
 
-  <p> 8. Hoe ervaart Marie het lezen van closed captions in termen van lettertype, grootte en kleur ? Zijn er aspecten die ze graag anders zou zien ? </p>
+2.&nbsp; Wat zijn de grootste frustraties of problemen van Marie met de huidige gesloten ondertiteling die ze gebruikt ?
 
-   <p> 9. Heeft Marie ooit problemen ondervonden met de timing of het tempo van closed captions ? Zo ja, hoe beïnvloedde dit haar kijkervaring ? </p>
+3.&nbsp; Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de gesloten ondertiteling niet voldoende informatie gaven over wat er in een scène gebeurde ?
 
-   <p> 10. Welke aanpassingsmogelijkheden zou Marie graag willen hebben bij het gebruik van closed captions, zoals lettergrootte, kleuren of weergave van emoties ? </p>
+4.&nbsp; Heeft Marie ooit moeite gehad om onderscheid te maken tussen verschillende sprekers in een gesprek vanwege de gesloten ondertiteling? Zo ja, kan ze een voorbeeld geven ?
+
+5.&nbsp; Hoe belangrijk vindt Marie de weergave van emoties en intonatie in gesloten ondertiteling ? Zijn er momenten waarop ze dit aspect miste ?
+
+6.&nbsp; Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschreven zou willen zien in de gesloten ondertiteling ?
+
+7.&nbsp; Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in de gesloten ondertiteling, zoals culturele referenties of complexe verhaallijnen ?
+
+8.&nbsp; Hoe ervaart Marie het lezen van gesloten ondertiteling in termen van lettertype, grootte en kleur ? Zijn er aspecten die ze graag anders zou zien ?
+
+9.&nbsp; Heeft Marie ooit problemen ondervonden met de timing of het tempo van gesloten ondertiteling ? Zo ja, hoe beïnvloedde dit haar kijkervaring ?
+
+10.&nbsp; Welke aanpassingsmogelijkheden zou Marie graag willen hebben bij het gebruik van gesloten ondertiteling, zoals lettergrootte, kleuren of weergave van emoties ?
+
+ 
