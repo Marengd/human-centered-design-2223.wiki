@@ -24,13 +24,12 @@ Ondertitel.
 <br>
 
 #### Titel
-1.&nbsp; Heeft Marie voorbeelden van films of shows waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten ? 
-&nbsp; Zo ja, wat maakte het verschil in die gevallen ?
+Heeft Marie voorbeelden van films of shows waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten ? Zo ja, wat maakte het verschil in die gevallen ?
 
-2.&nbsp; Wat zijn de grootste frustraties of problemen van Marie met de huidige closed captions die ze gebruikt ?
+Wat zijn de grootste frustraties of problemen van Marie met de huidige closed captions die ze gebruikt ?
 
 
-3.&nbsp; Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de closed captions niet voldoende informatie gaven over wat er in een scène gebeurde ?
+Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de closed captions niet voldoende informatie gaven over wat er in een scène gebeurde ?
 
 
 
