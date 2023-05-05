@@ -18,16 +18,16 @@
 [Vooruitblik](https://github.com/Marengd/human-centered-design-2223/wiki/Week-1-Vooruitblik) <br>
 
 ## Week 2
-[Voorbereiding]() <br>
+[Voorbereiding](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Voorbereiding) <br>
 
-[Design Principes]() <br>
+[Design Principes](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Design-Principes) <br>
 
-[Onderzoeksvragen]() <br>
-[Onderzoeksresultaten]() <br>
+[Onderzoeksvragen](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Onderzoeksvragen) <br>
+[Onderzoeksresultaten](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Onderzoeksresultaten) <br>
 
-[Evaluatie]() <br>
-[Conclusie]() <br>
-[Vooruitblik]() <br>
+[Evaluatie](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Evaluatie) <br>
+[Conclusie](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Conclusie) <br>
+[Vooruitblik]https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Vooruitblik() <br>
 
 ## Week 3
 [Reces]() <br>
