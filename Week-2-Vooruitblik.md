@@ -25,7 +25,7 @@ Korte beschrijving.
 <br>
 <br>
 
-### Voor de volgende test met Marie.
+### Voor de eindoplevering.
 
 ###### Afspraak.
 ...
