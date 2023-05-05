@@ -27,7 +27,7 @@
 
 [Evaluatie](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Evaluatie) <br>
 [Conclusie](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Conclusie) <br>
-[Vooruitblik]https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Vooruitblik() <br>
+[Vooruitblik](https://github.com/Marengd/human-centered-design-2223/wiki/Week-2-Vooruitblik) <br>
 
 ## Week 3
 [Reces]() <br>
