@@ -29,7 +29,7 @@ Ik ben ervan overtuigd dat het gebruik van deze technologie meer nuance kan bied
 <br>
 <br>
 
-### ...
+### Voor de volgende test met Marie.
 
 ###### ...
 Voor de volgende test met Marie, ontwikkel ik een prototype die meer nuance kan bieden door haar omgevingsgeluiden te laten ervaren door de vibratie van de "haptische motor". 
