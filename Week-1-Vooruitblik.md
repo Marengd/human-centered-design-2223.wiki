@@ -26,6 +26,11 @@ De meest voorkomende effecten van een 4DX- bioscoopzaal zijn bewegende of trille
 
 Ik ben ervan overtuigd dat het gebruik van deze technologie meer nuance kan bieden aan Marie tijdens het kijken naar een film.
 
+<br>
+<br>
+
+### ...
+
 
 
 
