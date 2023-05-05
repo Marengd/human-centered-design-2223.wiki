@@ -1,7 +1,22 @@
-   ## Hoe ik verder wil gaan
+### Titel.
+Korte beschrijving.
 
-   <p> Marie kan niet horen en is dus afhankelijk van haar andere zintuigen: zien, ruiken, proeven en voelen, aangezien horen niet mogelijk is. Een film kan bekeken worden, maar niet geroken of geproefd. Voelen daarentegen komt steeds vaker voor, zoals bij 4DX films waar beweging en trillingen van bioscoopstoelen zorgen voor een totaal andere ervaring. Het is niet onmogelijk om Marie's huiskamer om te bouwen tot een thuisbioscoop, maar laten we kijken naar wat we al tot onze beschikking hebben. Alle telefoons kunnen bijvoorbeeld trillen, waarbij iOS- apparaten nog een stap verder gaan met de zogenaamde "haptische engine". Deze engine is verantwoordelijk voor de trillingen en haptische feedback in een iOS- apparaat en kan een breed scala aan trillingspatronen en haptische feedbacksensaties met grote precisie en responsiviteit creëren.
+<br>
 
-Ik denk dat deze technologie enorm waardevol kan zijn. Zo kan ik bijvoorbeeld, gesynchroniseerd met het beeld van de film, het ritme van achtergrondmuziek nabootsen, waardoor het voor Marie duidelijk wordt wanneer er in de ondertiteling wordt aangegeven dat er uptempo muziek wordt afgespeeld. Daarnaast kan ik met trillingen en verschillende patronen ook sfeer creëren, denk aan een kalme of intense hartslag. Dit kan zelfs doorgetrokken worden naar speciale effecten zoals explosies, door continu getril in combinatie met schuddend beeld.
+###### Meta.
+### ...
+...
 
-Daarom wil ik voor volgende week een prototype hebben dat gebruikmaakt van de haptische engine om Marie deel te laten uitmaken van de film die ze bekijkt, te beginnen met een fragment uit een film. </p>
+<br>
+<br>
+
+### ...
+
+<br>
+
+###### ...
+
+
+
+
+ 
