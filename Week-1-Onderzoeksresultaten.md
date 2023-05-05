@@ -31,10 +31,13 @@ Marie noemde een voorbeeld uit een aflevering van "Langs de zijderoute", waarin 
 ### Onderscheid tussen sprekers en weergave van emoties.
 
 ###### Heeft Marie ooit moeite gehad om onderscheid te maken tussen verschillende sprekers in een gesprek vanwege de gesloten ondertiteling? Zo ja, kan ze een voorbeeld geven?
+
 Marie heeft soms moeite met het onderscheiden van sprekers in een gesprek, vooral als de namen niet duidelijk zijn uitgeschreven in de ondertiteling.
 
 <br>
+
 ###### Hoe belangrijk vindt Marie de weergave van emoties en intonatie in gesloten ondertiteling? Zijn er momenten waarop ze dit aspect miste?
+
 Marie vindt de weergave van emoties en intonatie in gesloten ondertiteling erg belangrijk. Ze miste dit aspect bijvoorbeeld in gesprekken waarin de sfeer en emotie niet duidelijk waren.
 
 <br>
@@ -43,6 +46,7 @@ Marie vindt de weergave van emoties en intonatie in gesloten ondertiteling erg b
 ### Beschrijving van geluidseffecten en achtergrondgeluiden.
 
 ###### Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschreven zou willen zien in de gesloten ondertiteling?
+
 Marie zou graag meer beschrijvingen van geluidseffecten en achtergrondgeluiden in gesloten ondertiteling zien, zoals schietgeluiden of andere onverwachte geluiden die een schrikreactie kunnen veroorzaken.
 
 <br>
@@ -50,6 +54,7 @@ Marie zou graag meer beschrijvingen van geluidseffecten en achtergrondgeluiden i
 ### Contextuele informatie en complexiteit.
 
 ###### Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in de gesloten ondertiteling, zoals culturele referenties of complexe verhaallijnen?
+
 Marie gaf aan dat er momenten zijn waarop ze extra contextuele informatie in de gesloten ondertiteling zou waarderen. Bijvoorbeeld wanneer een film of serie verwijzingen naar andere werken of culturele aspecten bevat die zij misschien niet kent.
 
 <br>
