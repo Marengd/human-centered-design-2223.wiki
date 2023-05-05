@@ -32,6 +32,8 @@ Marie noemde een voorbeeld uit een aflevering van "Langs de zijderoute", waarin 
 
 ### Onderscheid tussen sprekers en weergave van emoties.
 
+<br>
+
 ###### Heeft Marie ooit moeite gehad om onderscheid te maken tussen verschillende sprekers in een gesprek vanwege de gesloten ondertiteling? Zo ja, kan ze een voorbeeld geven?
 
 Marie heeft soms moeite met het onderscheiden van sprekers in een gesprek, vooral als de namen niet duidelijk zijn uitgeschreven in de ondertiteling.
@@ -47,6 +49,8 @@ Marie vindt de weergave van emoties en intonatie in gesloten ondertiteling erg b
 
 ### Beschrijving van geluidseffecten en achtergrondgeluiden.
 
+<br>
+
 ###### Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschreven zou willen zien in de gesloten ondertiteling?
 
 Marie zou graag meer beschrijvingen van geluidseffecten en achtergrondgeluiden in gesloten ondertiteling zien, zoals schietgeluiden of andere onverwachte geluiden die een schrikreactie kunnen veroorzaken.
@@ -54,6 +58,8 @@ Marie zou graag meer beschrijvingen van geluidseffecten en achtergrondgeluiden i
 <br>
 
 ### Contextuele informatie en complexiteit.
+
+<br>
 
 ###### Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in de gesloten ondertiteling, zoals culturele referenties of complexe verhaallijnen?
 
@@ -63,6 +69,8 @@ Marie gaf aan dat er momenten zijn waarop ze extra contextuele informatie in de 
 <br>
 
 ### Leesbaarheid en aanpassingsmogelijkheden.
+
+<br>
 
 ###### Hoe ervaart Marie het lezen van gesloten ondertiteling in termen van lettertype, grootte en kleur? Zijn er aspecten die ze graag anders zou zien?
 Marie ervaart over het algemeen geen problemen met het lezen van gesloten ondertiteling, maar zou het wel prettig vinden als ze de mogelijkheid had om het lettertype, de grootte en de kleur van de ondertiteling aan te passen aan haar eigen voorkeuren.
