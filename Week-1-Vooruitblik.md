@@ -31,9 +31,13 @@ Ik ben ervan overtuigd dat het gebruik van deze technologie meer nuance kan bied
 
 ### ...
 
+###### ...
+Voor de volgende test met Marie, ontwikkel ik een prototype die meer nuance kan bieden door haar omgevingsgeluiden te laten ervaren door de vibratie van de "haptische motor". 
 
+###### ...
+Voor de volgende test met Marie, ontwikkel ik een prototype dat meer nuance kan bieden door haar omgevingsgeluiden te laten ervaren door de "gesloten ondertiteling" fonetisch te transcriberen in bepaalde scènes.
 
+###### ...
+Voor de volgende test met Marie, stel ik een testplan op om ervoor te zorgen dat alle functionaliteiten en scenario's worden getest. Hierdoor kunnen we een grondige test uitvoeren en meer zekerheid krijgen over hoe het product zal worden ontvangen door Marie.
 
-
-
- 
+Dit stelt ons in staat om Marie een hoogwaardig en betrouwbaar product te bieden, dat haar kan helpen om haar doelen te bereiken.
