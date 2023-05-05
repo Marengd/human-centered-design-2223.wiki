@@ -12,7 +12,7 @@ Voorafgaand aan het kennismakingsgesprek hebben we ons als groep van acht verzam
 <br>
 <br>
 
-### Voor de tweede test met Marie.
+### Voor de eerste test met Marie.
 
 ###### Afspraak.
 Voor de test met Marie.
