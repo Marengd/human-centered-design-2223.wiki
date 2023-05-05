@@ -25,8 +25,3 @@ De testpersoon die mij is toegewezen, is Marie van Driessche.
 
 <br>
 Marie is doof en identificeert zich als zodanig, wat betekent dat haar eerste taal Nederlandse Gebarentaal is. Hierdoor heeft ze moeite met situaties waarbij geluid een belangrijke rol speelt.
-
-<br>
-<br>
-<br>
-<br>
