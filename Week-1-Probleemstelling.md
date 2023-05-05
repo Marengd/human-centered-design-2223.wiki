@@ -1,34 +1,3 @@
-### Title.
-Short description.
-
-<br>
-
-###### Meta.
-### Finding a solution for a problem of Marie van Driessche.
-Marie van Driessche is experiencing a specific problem for which I need to develop a solution to resolve it. The focus is on identifying and solving the problem that Marie van Driessche is facing.
-
-<br>
-<br>
-
-### Problem related to listening to podcasts.
-Marie, my test subject, is deaf. A transcription loses a lot of nuance for her. The goal is to create a solution that is as enjoyable for Marie as it is for someone who can hear.
-
-<br>
-<br>
-
-
-### Problem related to watching documentaries and movies.
-Marie loses a lot of nuance while watching a movie or documentary. Although many films offer closed captions, they are often as neutral as possible.
-
-<br>
-
-How can we enrich the closed captions so that they have more meaning for Marie?
-
-<br>
-<br>
-<br>
-<br>
-
 ### Titel.
 Korte beschrijving.
 
