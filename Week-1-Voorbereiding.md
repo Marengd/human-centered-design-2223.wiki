@@ -1,20 +1,3 @@
-### Title.
-Short description.
-
-<br>
-
-###### Meta.
-### Preparing for the Test with Marie.
-Unlike the other test subjects, Marie comes for an introductory meeting on the very day we receive the assignment. This leaves us with less time to prepare, but we don't want to let this opportunity pass us by. Therefore, it is essential that we gather as many insights and findings as possible.
-
-Prior to the meeting, we assembled as a group of eight to compile a list of questions. With these questions, we aim to get a comprehensive understanding of Marie as a person, the challenges she faces, and her perspective on potential solutions.
-...
-
-<br>
-<br>
-<br>
-<br>
-
 ### Titel.
 Korte beschrijving.
 
