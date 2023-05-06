@@ -22,6 +22,8 @@ Marie vond het érg leuk dat er trillingen waren toegevoegd aan de film, vooral 
 ###### Vindt Marie de trillingen en haptische feedback een toevoeging aan haar filmervaring of storend?
 Marie vond de trillingen en haptische feedback een goede toevoeging aan haar filmervaring.
 
+<br>
+
 ###### Maken de trillingen de filmervaring leuker en zorgt het ervoor dat Marie zich meer betrokken voelt bij de film?
 Zeker, de trillingen maakten de filmervaring leuker en zorgden ervoor dat Marie zich meer betrokken voelde bij de film.
 
