@@ -25,7 +25,7 @@ Marie's grootste frustraties met gesloten ondertiteling zijn onder andere het on
 <br>
 
 ###### Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de gesloten ondertiteling niet voldoende informatie gaven over wat er in een scène gebeurde?
-Marie noemde een voorbeeld uit een aflevering van "Langs de zijderoute", waarin twee hoofdpersonen bellen met elkaar, maar de ondertiteling liet overlappende gesprekken zien, waardoor ze niet wist wat er precies gebeurde.
+Marie noemde een voorbeeld uit een aflevering van "Langs de zijderoute", waarin twee hoofdpersonen bellen met elkaar, maar de ondertiteling liet enkel de tekst "overlappende gesprekken" zien, waardoor ze niet wist wat er precies gebeurde in deze scène.
 
 <br>
 <br>
