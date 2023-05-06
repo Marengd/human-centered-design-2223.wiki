@@ -23,7 +23,9 @@ Bij het ontwerpen voor Marie heb ik rekening gehouden met haar situatie als doof
 ### Ignore conventions.
 
 ###### ...
-Hoewel ik voor een traditionele lay- out heb gekozen voor het plaatsen van de gesloten ondertiteling, heb ik ervoor gekozen om de gesloten ondertiteling fonetisch te transcriberen en geen onderscheid te maken tussen "onbekende en bekende" geluiden. Dit is een innovatieve manier om de gesloten ondertiteling te verrijken en beter aan te laten sluiten op de behoeften van Marie. 
+Hoewel ik heb gekozen voor een traditionele lay-out om de gesloten ondertiteling te plaatsen, heb ik ervoor gekozen om de gesloten ondertiteling fonetisch te transcriberen en geen onderscheid te maken tussen bekende en onbekende geluiden. Dit is een innovatieve manier om de gesloten ondertiteling te verrijken en beter aan te laten sluiten op de behoeften van Marie.
+
+Als voorbeeld hiervan heb ik [Infected Screetching: Huaerh- hh, hoar- r- hr] in plaats van [Infected Screetching] in de gesloten ondertiteling geplaatst. Hoewel dit in eerste instantie misschien vreemd lijkt, beschrijft het wel het geluid dat de geïnfecteerden in de serie The Last of Us maken.
 
 <br>
 
