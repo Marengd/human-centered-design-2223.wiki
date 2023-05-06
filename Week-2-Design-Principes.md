@@ -22,7 +22,7 @@ Bij het ontwerpen voor Marie heb ik rekening gehouden met haar situatie als doof
 
 ### Ignore conventions.
 
-###### Conclusie
+###### ...
 Hoewel ik voor een traditionele lay- out heb gekozen voor het plaatsen van de gesloten ondertiteling, heb ik ervoor gekozen om de gesloten ondertiteling fonetisch te transcriberen en geen onderscheid te maken tussen "onbekende en bekende" geluiden. Dit is een innovatieve manier om de gesloten ondertiteling te verrijken en beter aan te laten sluiten op de behoeften van Marie. 
 
 <br>
@@ -47,8 +47,10 @@ Door me te richten op de kernbehoeften van Marie, heb ik de gesloten ondertiteli
 
 ### Add non- sense.
 
-###### Conclusie
-...
+###### ...
+Het toepassen van de haptische motor om bijpassende trillingen en trillingspatronen toe te voegen is een voorbeeld van het toevoegen van "nonsense" om nieuwe ideeën te genereren en creativiteit te stimuleren. 
+
+In het geval van het toevoegen van trillingen en trillingspatronen aan de gesloten ondertiteling, kan dit op het eerste gezicht als "nonsense" worden beschouwd omdat het niet direct gerelateerd is aan het probleem van het missen van nuances in de gesloten ondertiteling. Echter, door buiten de gebaande paden te denken en nieuwe mogelijkheden te verkennen, heeft dit geleid tot een innovatieve oplossing die de kijkervaring van Marie aanzienlijk verbetert en haar meer betrokken maakt bij de inhoud.
 
 <br>
 <br>
