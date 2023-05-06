@@ -33,12 +33,6 @@ Er heerste een goede en plezierige sfeer. Na een goede kennismaking met Marie de
 ###### Punt 1
 ...
 
-###### Punt 2
-...
-
-###### Punt 3
-...
-
 <br>
 <br>
 
