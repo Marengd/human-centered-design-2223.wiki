@@ -29,26 +29,13 @@ We stelde goede vragen om inzichten te verzamelen, en vroegen door waar nodig.
 ###### Punt 1
 Vanwege tijdsgebrek hebben we ons gericht op het opstellen van een vragenlijst om zoveel mogelijk inzichten te verzamelen. Echter, binnen de beschikbare tijd hadden we wellicht een eenvoudig prototype kunnen ontwikkelen, zodat er in ieder geval iets kon worden getest.
 
-###### Punt 2
-...
-
-###### Punt 3
-...
-
 <br>
 <br>
 
 ### Waar wij mee door zullen gaan, tijdens het testen met Marie.
 
 ###### Punt 1
-...
+We zullen er vanaf nú altijd voor zorgen dat we een prototype hebben om te testen. Het prototype hoeft niet perfect te zijn, zolang we maar kunnen testen en verschillende mogelijkheden kunnen toetsen.
 
 ###### Punt 2
-...
-
-###### Punt 3
-...
-
-
-
- 
+We zullen ervoor zorgen dat er altijd een prettige en plezierige sfeer heerst, zodat Marie zich op haar gemak voelt. Hierdoor is ze waarschijnlijk eerder bereid om bepaalde punten aan te geven, en kunnen we de meest waardevolle inzichten verzamelen.
