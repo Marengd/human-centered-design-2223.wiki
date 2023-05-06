@@ -14,58 +14,45 @@ Korte beschrijving.
 
 <br>
 
-###### Onderzoeksvraag
+###### Hoe ervaart Marie de trillingen en haptische feedback tijdens het kijken van de film?
 ...
 
 <br>
 
-###### Onderzoeksvraag
-...
-
-<br>
-
-###### Onderzoeksvraag
+###### Maken de trillingen de filmervaring leuker en zorgt het ervoor dat Marie zich meer betrokken voelt bij de film?
 ...
 
 <br>
 <br>
 
-### Thema 2.
+### Nauwkeurigheid.
 
 <br>
 
-###### Onderzoeksvraag
+###### Kloppen de trillingen en haptische feedback met de scènes in de film?
 ...
 
 <br>
 
-###### Onderzoeksvraag
+###### Is de timing van de trillingen en haptische feedback correct en sluit deze aan bij de gebeurtenissen in de film?
 ...
 
 <br>
 
-###### Onderzoeksvraag
+###### Zou het variëren van de intensiteit van de trillingen op een meer subtiele manier de filmervaring van Marie verbeteren, of zou het alleen maar verwarrend zijn?
 ...
 
 <br>
 <br>
 
-### Thema 3.
+### Intensiteit van trillingen.
 
 <br>
 
-###### Onderzoeksvraag
+###### Is de intensiteit van de trillingen passend bij de gebeurtenissen in de film?
 ...
 
 <br>
 
-###### Onderzoeksvraag
+###### Kan Marie het verschil in intensiteit tussen verschillende trillingen ervaren?
 ...
-
-<br>
-
-###### Onderzoeksvraag
-...
-
-<br>
-<br>
