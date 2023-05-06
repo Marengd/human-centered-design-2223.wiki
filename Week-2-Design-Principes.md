@@ -14,8 +14,8 @@ Korte beschrijving.
 
 ### Study Situation.
 
-###### Conclusie
-Bij het ontwerpen voor Marie heb ik rekening gehouden met haar situatie als doof persoon en haar behoefte aan meer nuance bij het kijken naar films. Door deze specifieke situatie in overweging te nemen, heb ik een oplossing kunnen vinden die beter aansluiten bij haar behoeften.
+###### ...
+Bij het ontwerpen voor Marie heb ik rekening gehouden met haar situatie als doof persoon en haar behoefte aan meer nuance tijdens het kijken van films. Tijdens het kennismakingsgesprek heb ik ontdekt hoe zij films kijkt en wat haar huidige frustraties zijn, waardoor ik een oplossingsrichting heb ontwikkeld die beter aansluit op Marie's behoeften.
 
 <br>
 <br>
