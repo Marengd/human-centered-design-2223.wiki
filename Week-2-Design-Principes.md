@@ -27,9 +27,8 @@ Hoewel ik voor een traditionele lay- out heb gekozen voor het plaatsen van de ge
 
 <br>
 
-```shell
-# Plaatje.
-```
+![...](https://github.com/Marengd/human-centered-design-2223/blob/main/docs/assets/imgs/wiki-closed-captions-difference-example.jpg)
+
 
 <br>
 <br>
