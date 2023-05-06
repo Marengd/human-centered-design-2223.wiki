@@ -28,13 +28,7 @@ Hoewel ik voor een traditionele lay- out heb gekozen voor het plaatsen van de ge
 <br>
 
 ```shell
-# Zo heb ik bijvoorbeeld.
-
-[DOG BARKS: WOOF WOOF]
-
-# In plaats van.
-
-[Dog barks]
+# Plaatje.
 ```
 
 <br>
@@ -42,8 +36,11 @@ Hoewel ik voor een traditionele lay- out heb gekozen voor het plaatsen van de ge
 
 ### Prioritise Identity.
 
-###### Conclusie
-...
+###### ...
+
+Ik heb de identiteit van de gebruiker, in dit geval Marie, als prioriteit gesteld. Om de gesloten ondertiteling meer betekenis te geven en de kijkervaring te verbeteren, heb ik ervoor gekozen om deze fonetisch te transcriberen en te combineren met trillingen, waardoor meer nuances kunnen worden waargenomen. Hierdoor creëer ik meer betrokkenheid bij de inhoud.
+
+Door me te richten op de kernbehoeften van Marie, heb ik de gesloten ondertiteling verrijkt en heb ik geprioriteerd wat voor haar het belangrijkst is in de content en lay- out van het prototype.
 
 <br>
 <br>
