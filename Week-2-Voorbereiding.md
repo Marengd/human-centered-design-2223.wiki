@@ -9,7 +9,7 @@ Marie verschilde van de andere proefpersonen doordat zij al op de dag van de opd
 
 Tussen de eerste en de tweede test met Marie zit nu een week, waarin we de tijd hebben om een prototype uit te werken om meer bevindingen en inzichten te verzamelen voor de eindoplevering.
 
-In de <a href="https://github.com/Marengd/human-centered-design-2223/wiki/Week-1-Vooruitblik">vooruitblik</a> van week 1 heb ik aangegeven dat ik ervan overtuigd ben dat het gebruik van de haptische motor meer nuance kan bieden aan Marie tijdens het kijken van een film, hier ben ik mee aan de slag gegaan.
+In de vooruitblik van week 1 heb ik aangegeven dat ik ervan overtuigd ben dat het gebruik van de haptische motor meer nuance kan bieden aan Marie tijdens het kijken van een film, hier ben ik mee aan de slag gegaan.
 
 Voor de tweede test met Marie wil ik dit graag op de proef stellen en heb ik een prototype ontwikkeld waarin drie fragmenten te bekijken zijn uit drie verschillende films. In dit prototype maak ik gebruik van de haptische motor in de telefoon om haar geluiden te laten ervaren in plaats van te horen. 
 
