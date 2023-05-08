@@ -16,9 +16,10 @@ Het is echter niet realistisch om Marie's huiskamer om te bouwen tot een thuisbi
 <br>
 <br>
 
-### Het verkennen van mogelijkheden voor een complete filmervaring voor Marie.
 
 ###### Kern.
+### Het verkennen van mogelijkheden voor een complete filmervaring voor Marie.
+
 De meest voorkomende effecten van een 4DX- bioscoopzaal zijn bewegende of trillende bioscoopstoelen die synchroon lopen met acties in de film. Deze bewegingen kunnen het gevoel geven van vallen of bevingen. Ons dagelijks gebruikte apparaat, de telefoon, heeft ook de mogelijkheid om voelbare sensaties te geven. Moderne telefoons zijn uitgerust met een "haptische motor" die het mogelijk maakt om met grote precisie en responsiviteit een breed scala aan trillingspatronen te creëren, die op specifieke punten kunnen worden aangeroepen.
 
 Ik ben ervan overtuigd dat het gebruik van deze technologie meer nuance kan bieden aan Marie tijdens het kijken naar een film.
