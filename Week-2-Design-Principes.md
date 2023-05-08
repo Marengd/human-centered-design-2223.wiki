@@ -23,7 +23,7 @@ Als voorbeeld hiervan heb ik [ Infected Screetching : Huaerh- hh, hoar- r- hr ] 
 
 ![...](https://github.com/Marengd/human-centered-design-2223/blob/main/docs/assets/imgs/wiki-closed-captions-difference-example.png)
 
-###### Screenshot van HBO MAX uit The Last Of Us.
+Screenshot van HBO MAX uit The Last Of Us.
 
 
 <br>
