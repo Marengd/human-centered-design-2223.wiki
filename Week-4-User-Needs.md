@@ -39,32 +39,32 @@ Wanneer Marie op een bepaald moment in de film een scène beter wil begrijpen, p
 
 <br>
 
-###### Stap 1
+###### Stap 1.
 Marie kiest een film of serie uit die ze wil kijken op haar mobiele apparaat.
 
 <br>
 
-###### Stap 2
+###### Stap 2.
 Ze schakelt het haptische ondertitelingsysteem in, dat ontworpen is om haar via trillingen geluiden en nuances mee te geven.
 
 <br>
 
-###### Stap 3
+###### Stap 3.
 Marie kiest een film of serie uit die ze wil kijken op haar mobiele apparaat.
 
 <br>
 
-###### Stap 4
+###### Stap 4.
 Het systeem maakt gebruik van de haptische motor in haar mobiele apparaat om drie niveaus van feedback te geven light, medium en heavy.
 
 <br>
 
-###### ...
+###### Stap 5.
 Tijdens het kijken van de film worden geluidseffecten, zoals het herladen van een geweer, nagebootst door het mobiele apparaat op het juiste moment te laten trillen. Bijvoorbeeld, een lichte trilling gevolgd door een zware trilling op het ritme van het herladen van een geweer.
 
 <br>
 
-###### ...
+###### Stap 6.
 Dialogen worden weergegeven met gesloten ondertiteling, die zijn verrijkt met extra informatie over de toon, emotie en intentie van de spreker om Marie meer context en betekenis te bieden.
 
 <br>
