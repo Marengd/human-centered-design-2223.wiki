@@ -1,5 +1,5 @@
 ### Design Principes.
-In dit hoofdstuk worden de ontwerpprincipes besproken die zijn beschreven in het artikel "Flipping Things" van Vasilis van Gemert, en hoe deze principes kunnen worden toegepast in het ontwerpen van een product voor Marie.
+In dit hoofdstuk worden de ontwerpprincipes besproken die zijn beschreven in het artikel "Flipping Things" van Vasilis van Gemert, en hoe deze principes zijn toegepast in het ontwerpen van een product voor Marie.
 
 <br>
 <br>
