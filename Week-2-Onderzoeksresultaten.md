@@ -1,19 +1,10 @@
-### Titel.
-Korte beschrijving.
-
-<br>
-
-###### Meta.
-### ...
-...
+### Onderzoeksresultaten.
+In dit hoofdstuk worden de onderzoeksresultaten van het testen met Marie gepresenteerd.
 
 <br>
 <br>
 
 ### Ervaring.
-
-<br>
-
 ###### Hoe ervaart Marie de trillingen en haptische feedback tijdens het kijken van de film?
 Marie vond het érg leuk dat er trillingen waren toegevoegd aan de film, vooral wanneer deze goed waren afgestemd met de gebeurtenissen in de film.
 
