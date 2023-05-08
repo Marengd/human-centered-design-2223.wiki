@@ -5,7 +5,7 @@ In dit hoofdstuk zal ik beschrijven welke stappen ik ga ondernemen voor de volge
 <br>
 
 ###### Inleiding.
-###### Waardevolle feedback en ervaring opgedaan tijdens test met Marie.
+### Waardevolle feedback en ervaring opgedaan tijdens test met Marie.
 Na een succesvolle test met Marie kunnen we met zekerheid zeggen dat we een waardevolle ervaring hebben opgedaan en nuttige feedback hebben ontvangen om onze prototypes te verbeteren. Wat ik zelf erg prettig vond aan de tweede test met Marie is dat zij zelf ontwerper is. Ik had niet het gevoel dat ik feedback ontving van een testpersoon, maar van een "creative director" die door haar ervaring en deskundigheid enorm bruikbare feedback heeft gegeven. Het was een slimme zet van ons om binnen hetzelfde onderwerp allemaal een andere oplossingsrichting te bedenken. Op deze manier kunnen we niet alleen leren van de feedback op ons eigen project, maar ook die van anderen.
 
 <br>
