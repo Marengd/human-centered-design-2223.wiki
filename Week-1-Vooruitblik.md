@@ -6,10 +6,9 @@ In dit hoofdstuk zal ik beschrijven welke stappen ik ga ondernemen voor de volge
 
 <br>
 
-###### Vooruitblik.
+###### Inleiding.
 ### De uitdaging om een filmervaring met nuance te creëren voor Marie.
 
-###### Inleiding.
 Marie is Doof, en daarom afhankelijk van haar andere zintuigen, namelijk zien, ruiken, proeven en voelen. Marie kan meekrijgen wat er zich in de film afspeelt door deze te bekijken, maar kan de geuren en smaken van een film, niet ruiken of proeven. Naast 'Virtual Reality', die ons hier een stap dichterbij zou kunnen brengen, slagen de 20 effecten in 4DX- bioscoopzalen erin, om een filmervaring te creëeren die alle zintuigen weet te prikkelen. 
 
 Het is echter niet realistisch om Marie's huiskamer om te bouwen tot een thuisbioscoopzaal, daarom kijken we naar de mogelijkheden die we al hebben. 
@@ -19,7 +18,7 @@ Het is echter niet realistisch om Marie's huiskamer om te bouwen tot een thuisbi
 
 ### Het verkennen van mogelijkheden voor een complete filmervaring voor Marie.
 
-###### Slot.
+###### Kern.
 De meest voorkomende effecten van een 4DX- bioscoopzaal zijn bewegende of trillende bioscoopstoelen die synchroon lopen met acties in de film. Deze bewegingen kunnen het gevoel geven van vallen of bevingen. Ons dagelijks gebruikte apparaat, de telefoon, heeft ook de mogelijkheid om voelbare sensaties te geven. Moderne telefoons zijn uitgerust met een "haptische motor" die het mogelijk maakt om met grote precisie en responsiviteit een breed scala aan trillingspatronen te creëren, die op specifieke punten kunnen worden aangeroepen.
 
 Ik ben ervan overtuigd dat het gebruik van deze technologie meer nuance kan bieden aan Marie tijdens het kijken naar een film.
@@ -27,6 +26,7 @@ Ik ben ervan overtuigd dat het gebruik van deze technologie meer nuance kan bied
 <br>
 <br>
 
+###### Slot.
 ### Voor de volgende test met Marie.
 
 ###### Afspraak 1a.
