@@ -1,19 +1,15 @@
 ...
 
-### Titel.
-Korte beschrijving.
+### User Needs.
+In dit hoofdstuk wordt het verhaal van een gebruiker in actie beschreven en wordt uitgelegd hoe de oplossingsrichting de kijkervaring van Marie, kan verbeteren.
 
 <br>
 
-###### Meta.
-### ...
-...
-
-<br>
-<br>
+###### User Scenario.
+### het verhaal van een gebruiker in actie.
 
 ### Who ?
-###### ...
+###### Voor wie maken we de oplossingsrichting ?
 Marie van Driessche, 34 jaar oud, is een dove 'UX Designer' uit Amsterdam. Haar eerste taal is Nederlandse Gebarentaal. Ze werkt bij 'UpInk', een digitaal ontwerpbureau met maatschappelijke doeleinden. 
 
 Marie is dol op sporten, koken, kookboeken lezen en het kijken van films en series. 
@@ -25,7 +21,7 @@ Marie heeft moeite met situaties waar geluid een belangrijke rol speelt, zoals b
 
 ### What ?
 
-###### ...
+###### Wat wil de gebruiker bereiken met de oplossingsrichting ?
 Marie wil een film of serie kijken en alle geluiden, dialogen en nuances ervaren die voor horende mensen hoorbaar zijn.
 
 
@@ -34,7 +30,7 @@ Marie wil een film of serie kijken en alle geluiden, dialogen en nuances ervaren
 
 ### How ?
 
-###### ...
+###### Hoe gebruikt de gebruiker de oplossingsrichting ?
 Op een ontspannen avond besluit Marie een film of serie te kijken op haar mobiele apparaat. Ze is enthousiast om het haptische ondertitelingsysteem te proberen, dat speciaal ontworpen is om haar via trillingen geluiden en nuances mee te geven. Voordat ze begint met kijken, schakelt ze het systeem in en stelt het in op de juiste instellingen.
 
 Terwijl Marie in de film wordt gezogen, merkt ze op hoe het haptische ondertitelingsysteem de haptische motor in haar mobiele apparaat gebruikt om drie niveaus van feedback te geven: light, medium en heavy. Dit stelt haar in staat om de subtiele geluidseffecten van de film te ervaren, zoals het herladen van een geweer. Het systeem bootst dit geluid na door op het juiste moment een lichte trilling te geven, gevolgd door een zware trilling op het ritme van het herladen van het geweer.
@@ -45,22 +41,22 @@ Wanneer Marie op een bepaald moment in de film een scène beter wil begrijpen, p
 
 <br>
 
-###### ...
+###### Stap 1
 Marie kiest een film of serie uit die ze wil kijken op haar mobiele apparaat.
 
 <br>
 
-###### ...
+###### Stap 2
 Ze schakelt het haptische ondertitelingsysteem in, dat ontworpen is om haar via trillingen geluiden en nuances mee te geven.
 
 <br>
 
-###### ...
+###### Stap 3
 Marie kiest een film of serie uit die ze wil kijken op haar mobiele apparaat.
 
 <br>
 
-###### ...
+###### Stap 4
 Het systeem maakt gebruik van de haptische motor in haar mobiele apparaat om drie niveaus van feedback te geven light, medium en heavy.
 
 <br>
@@ -83,7 +79,7 @@ Als Marie een specifieke scène beter wil begrijpen, kan ze pauzeren en meer ged
 
 ### Why ?
 
-###### Waarom maakt Marie gebruik van de oplossingsrichting ?
+###### Waarom wordt er gebruik gemaakt van de oplossingsrichting ?
 Marie wil films en series kunnen ervaren op een manier die zo dicht mogelijk bij de ervaring van horende mensen komt. 
 
 Het haptische ondertitelingsysteem stelt haar in staat om geluiden en nuances, die normaal gesproken verloren gaan voor dove mensen, te ervaren via trillingen en verrijkte closed captions. 
