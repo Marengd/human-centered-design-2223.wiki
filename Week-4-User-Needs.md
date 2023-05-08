@@ -83,7 +83,7 @@ Als Marie een specifieke scène beter wil begrijpen, kan ze pauzeren en meer ged
 
 ### Why ?
 
-###### ...
+###### Waarom maakt Marie gebruik van de oplossingsrichting ?
 Marie wil films en series kunnen ervaren op een manier die zo dicht mogelijk bij de ervaring van horende mensen komt. 
 
 Het haptische ondertitelingsysteem stelt haar in staat om geluiden en nuances, die normaal gesproken verloren gaan voor dove mensen, te ervaren via trillingen en verrijkte closed captions. 
