@@ -25,5 +25,5 @@ Voor de eerste demo ben ik vooral aan de slag gegaan met het opzetten van de tec
 ###### Slot.
 ### Voor de eindoplevering.
 
-###### Afspraak.
+###### Afspraak 1a.
 Ik zal de trillingen in de haptische motor verfijnen om het verschil in trillingen beter waarneembaar te maken en het gevoel van een film beter aan te vullen tegen de tijd van de eindoplevering.
