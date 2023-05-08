@@ -6,10 +6,10 @@ In dit hoofdstuk zal ik beschrijven welke stappen ik ga ondernemen voor de volge
 
 <br>
 
-###### Vooruitblik
+###### Vooruitblik.
 ### De uitdaging om een filmervaring met nuance te creëren voor Marie.
 
-###### Inleiding
+###### Inleiding.
 Marie is Doof, en daarom afhankelijk van haar andere zintuigen, namelijk zien, ruiken, proeven en voelen. Marie kan meekrijgen wat er zich in de film afspeelt door deze te bekijken, maar kan de geuren en smaken van een film, niet ruiken of proeven. Naast 'Virtual Reality', die ons hier een stap dichterbij zou kunnen brengen, slagen de 20 effecten in 4DX- bioscoopzalen erin, om een filmervaring te creëeren die alle zintuigen weet te prikkelen. 
 
 Het is echter niet realistisch om Marie's huiskamer om te bouwen tot een thuisbioscoopzaal, daarom kijken we naar de mogelijkheden die we al hebben. 
