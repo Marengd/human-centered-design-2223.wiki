@@ -1,9 +1,9 @@
 ### Titel.
-Korte beschrijving.
+In dit hoofdstuk wordt beschreven hoe ik mij voorbereid heb op het testen met Marie.
 
 <br>
 
-###### Meta.
+###### Voorbereiding.
 ### Voorbereiden op de tweede test met Marie.
 Marie verschilde van de andere proefpersonen doordat zij al op de dag van de opdracht voor een kennismakingsgesprek kwam. Hierdoor hadden we minder tijd om ons voor te bereiden en hebben we enkel bevindingen en inzichten kunnen verzamelen door haar een lijst met vragen te stellen.
 
@@ -22,14 +22,14 @@ Tot slot heb ik een testplan opgesteld met onderzoeksvragen waarop ik graag antw
 
 ### Voor de tweede test met Marie.
 
-###### Afspraak.
+###### Afspraak 1a.
 Heb ik een prototype ontwikkeld om Marie omgevingsgeluiden te laten ervaren door middel van de haptische motor in plaats van te horen.
 
-###### Afspraak.
+###### Afspraak 2a.
 Heb ik de gesloten ondertiteling fonetisch getranscribeerd om Marie meer nuance te bieden bij het kijken van de films.
 
-###### Afspraak.
+###### Afspraak 3a.
 Heb ik het prototype van te voren getest.
 
-###### Afspraak.
+###### Afspraak 4a.
 Heb ik een testplan opgesteld met onderzoeksvragen om meer zekerheid te krijgen over hoe het product zal worden ontvangen door Marie.
