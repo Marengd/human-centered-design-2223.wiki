@@ -1,9 +1,9 @@
-### Titel.
-Korte beschrijving.
+### De opdracht.
+In dit hoofdstuk wordt de opdracht om een uniek en op maat gemaakt ontwerp te creëren voor een specifieke persoon beschreven.
 
 <br>
 
-###### AB , Taal.
+###### De opdracht.
 ### Een op maat gemaakt ontwerp voor één specifieke persoon.
 In dit vak hebben we de taak om een ontwerp te maken voor een specifieke persoon. We testen en verbeteren ons ontwerp elke week door middel van iteratie, met als doel om uiteindelijk een uniek en op maat gemaakt ontwerp te creëren voor deze persoon.
 
