@@ -1,5 +1,5 @@
-### Titel.
-Korte beschrijving.
+### Onderzoeksvragen over Marie's ervaringen met gesloten ondertiteling.
+In dit hoofdstuk worden de onderzoeksvragen gepresenteerd die specifiek gericht zijn op het verkennen van Marie's ervaringen met gesloten ondertiteling. 
 
 <br>
 
