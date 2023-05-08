@@ -1,15 +1,10 @@
-### Titel.
-Korte beschrijving.
-
-<br>
-
-###### Meta.
-### ...
-...
+### Onderzoeksresultaten
+In dit hoofdstuk worden de onderzoeksresultaten van het onderzoek naar Marie's ervaringen met gesloten ondertiteling gepresenteerd.
 
 <br>
 <br>
 
+###### Onderzoeksresultaten.
 ### Kwaliteit en effectiviteit van gesloten ondertiteling.
 
 <br>
