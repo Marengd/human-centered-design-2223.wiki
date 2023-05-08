@@ -12,13 +12,13 @@ In dit hoofdstuk presenteer ik de onderzoeksvragen die specifiek gericht zijn op
 
 ### Kwaliteit en effectiviteit van gesloten ondertiteling.
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 1a.
 Heeft Marie voorbeelden van films of shows waarbij ze vond dat de gesloten ondertiteling bijzonder goed of slecht werkten ? Zo ja, wat maakte het verschil in die gevallen ?
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 2a.
 Wat zijn de grootste frustraties of problemen van Marie met de huidige gesloten ondertiteling die ze gebruikt ?
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 3a.
 Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de gesloten ondertiteling niet voldoende informatie gaven over wat er in een scène gebeurde ?
 
 <br>
@@ -26,10 +26,10 @@ Kan Marie een specifiek moment noemen waarop ze het gevoel had dat de gesloten o
 
 ### Onderscheid tussen sprekers en weergave van emoties.
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 1b.
 Heeft Marie ooit moeite gehad om onderscheid te maken tussen verschillende sprekers in een gesprek vanwege de gesloten ondertiteling? Zo ja, kan ze een voorbeeld geven ?
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 2b.
 Hoe belangrijk vindt Marie de weergave van emoties en intonatie in gesloten ondertiteling? Zijn er momenten waarop ze dit aspect miste ?
 
 <br>
@@ -37,7 +37,7 @@ Hoe belangrijk vindt Marie de weergave van emoties en intonatie in gesloten onde
 
 ### Beschrijving van geluidseffecten en achtergrondgeluiden.
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 1c.
 Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschreven zou willen zien in de gesloten ondertiteling ?
 
 <br>
@@ -45,7 +45,7 @@ Zijn er specifieke geluidseffecten of achtergrondgeluiden die Marie graag beschr
 
 ### Contextuele informatie en complexiteit.
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 1d.
 Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in de gesloten ondertiteling, zoals culturele referenties of complexe verhaallijnen ?
 
 <br>
@@ -53,11 +53,11 @@ Zijn er momenten waarop Marie extra contextuele informatie zou willen hebben in 
 
 ### Leesbaarheid en aanpassingsmogelijkheden.
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 1e.
 Hoe ervaart Marie het lezen van gesloten ondertiteling in termen van lettertype, grootte en kleur? Zijn er aspecten die ze graag anders zou zien ?
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 2e.
 Heeft Marie ooit problemen ondervonden met de timing of het tempo van gesloten ondertiteling? Zo ja, hoe beïnvloedde dit haar kijkervaring ?
 
-###### Onderzoeksvraag
+###### Onderzoeksvraag 3e.
 Welke aanpassingsmogelijkheden zou Marie graag willen hebben bij het gebruik van gesloten ondertiteling, zoals lettergrootte, kleuren of weergave van emoties ?
