@@ -1,5 +1,3 @@
-...
-
 ### User Needs.
 In dit hoofdstuk wordt het verhaal van een gebruiker in actie beschreven en wordt uitgelegd hoe de oplossingsrichting de kijkervaring van Marie, kan verbeteren.
 
