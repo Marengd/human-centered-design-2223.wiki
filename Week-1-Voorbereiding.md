@@ -15,11 +15,5 @@ Voorafgaand aan het kennismakingsgesprek hebben we ons als groep van acht verzam
 ### Voor de eerste test met Marie.
 
 ###### Afspraak.
-Voor de test met Marie.
-
-###### Afspraak.
-Voor de test met Marie.
-
-###### Afspraak.
-Voor de test met Marie.
+Voor de test met Marie. Heb ik een lijst met onderzoeksvragen opgesteld die mij helpen bij het verzamelen van zo veel mogelijk inzichten en bevindingen.
  
