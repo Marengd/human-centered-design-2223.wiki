@@ -9,6 +9,8 @@ Short description.
 ### Verrijking van de filmervaring met haptische technologie.
 voelbare sensaties brengen de filmervaring tot leven en creëren een diepere betrokkenheid voor Marie.
 
+<br>
+
 ###### Inleiding.
 De filmervaring voor Marie kan worden verbeterd door gebruik te maken van haptische technologie. Deze technologie maakt gebruik van de trilfunctie in moderne telefoons, waardoor voelbare sensaties gecreëerd kunnen worden die synchroon lopen met de acties en gebeurtenissen in de film.
 
