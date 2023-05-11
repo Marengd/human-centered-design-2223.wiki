@@ -7,7 +7,7 @@ Een beknopte samenvatting van de ontwikkelde oplossing met haptische technologie
 ![...](https://github.com/Marengd/human-centered-design-2223/blob/main/docs/assets/imgs/readme-header-image.jpg)
 
 ### Verrijking van de filmervaring met haptische technologie.
-voelbare sensaties brengen de filmervaring tot leven en creëren een diepere betrokkenheid voor Marie.
+Voelbare sensaties brengen de filmervaring tot leven en creëren een diepere betrokkenheid voor Marie.
 
 <br>
 
