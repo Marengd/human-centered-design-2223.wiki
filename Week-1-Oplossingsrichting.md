@@ -1,25 +1,31 @@
-### Title.
-Short description.
-
-<br>
-
-###### Meta.
-### ...
+### Oplossingsrichting
 ...
 
 <br>
 <br>
-<br>
-<br>
 
-### Titel.
-Korte beschrijving.
+### Het ontstaan van deze oplossingsrichting.
 
-<br>
-
-###### Meta.
-### ...
+###### Verhaal.
 ...
+
+<br>
+<br>
+
+### Waarom ik denk dat dit werkt ?
+
+###### Verhaal.
+...
+
+<br>
+<br>
+
+### De oplossingsrichting ?
+
+###### Verhaal.
+...
+
+
 
 
 [ Oplossingsrichting, <br>
