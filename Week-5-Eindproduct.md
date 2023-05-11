@@ -1,5 +1,5 @@
 ### Eindproduct
-Short description.
+Een beknopte samenvatting van de ontwikkelde oplossing met haptische technologie om de filmervaring voor Marie te verbeteren.
 
 <br>
 <br>
