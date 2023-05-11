@@ -1,5 +1,5 @@
 ### Oplossingsrichting
-...
+Samenvatting van de ontwikkelde oplossingsrichting.
 
 <br>
 <br>
