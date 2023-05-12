@@ -26,7 +26,7 @@ Er heerste een goede en plezierige sfeer. Na een goede kennismaking met Marie de
 ### Wat ging er minder goed, tijdens het testen met Marie.
 
 ###### Punt 1b.
-...
+.
 
 <br>
 <br>
