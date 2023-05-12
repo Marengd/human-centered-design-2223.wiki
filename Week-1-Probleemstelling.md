@@ -3,7 +3,7 @@ In dit hoofdstuk wordt het probleem van Marie van Driessche beschreven dat moet 
 
 <br>
 
-###### Meta.
+###### Probleemstelling
 ### Een oplossing vinden voor een probleem van Marie van Driessche.
 Marie van Driessche ondervindt een specifiek probleem waarvoor ik een oplossing moet uitwerken om het op te lossen. De focus ligt hierbij op het identificeren en oplossen van het probleem waarmee Marie van Driessche te maken heeft.
 
