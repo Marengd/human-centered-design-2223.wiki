@@ -5,21 +5,10 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 ###### Secundaire Titel
 ### Primaire Titel
-...
+Als buurtbewoner van Amsterdam, heb ik moeite bij het toevoegen van relevante informatie tijdens het aanmelden van mijn plant. 
 
 <br>
 <br>
-
-###### Secundaire Titel
-### Primaire Titel
-...
-
-<br>
-<br>
-
-###### Secundaire Titel
-### Primaire Titel
-...
 
 <br>
 
